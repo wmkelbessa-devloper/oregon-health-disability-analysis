@@ -1,0 +1,28 @@
+MULTNOMAH COUNTY FORECAST INVESTIGATION
+
+Project:
+Oregon Health & Disability Services
+
+Finding:
+PSU's official age-sex county forecast download
+matches the 35-county dataset already inspected.
+
+Multnomah County is excluded from PSU's standard
+county forecast program.
+
+Metro is the designated source for Multnomah
+County and the Metro Urban Growth Boundary.
+
+Metro 2025-2050 distributed forecast:
+- Provides county-level population totals.
+- Includes Multnomah County.
+- Published county totals include 2025, 2040,
+  and 2050.
+- Does not establish a directly compatible
+  18-age-group, two-sex forecast dataset.
+
+Decision:
+Do not invent or estimate missing age-sex values.
+Request compatible data from Metro.
+Keep incompatible sources separate.
+Document any remaining coverage limitation.

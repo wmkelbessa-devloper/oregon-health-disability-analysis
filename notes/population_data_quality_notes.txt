@@ -1,0 +1,42 @@
+OREGON HEALTH & DISABILITY PROJECT
+POPULATION FORECAST DATA QUALITY NOTES
+
+Dataset:
+PSU Population Research Center
+County-level age-specific population estimates and forecasts
+
+Worksheet:
+age_specific_combined_results
+
+Data structure:
+- 31,500 records.
+- 35 Oregon counties.
+- 18 age groups.
+- 2 sex categories.
+- Historical years: 1990, 2000, 2010, 2020.
+- Forecast years: 2025–2045.
+- Target analysis year: 2035.
+
+Validation:
+- 0 duplicate records.
+- 0 missing values.
+- 1,260 records per year.
+- 36 records per county per year.
+
+County coverage:
+- Population dataset contains 35 counties.
+- Disability dataset contains 36 counties.
+- Multnomah County is absent from the
+  population forecast dataset.
+
+Treatment:
+- Original population figures retained.
+- No missing county values invented.
+- County coverage mismatch documented.
+- Further source investigation required
+  before combining datasets.
+
+Important limitation:
+Population forecasts are not disability forecasts.
+Do not present population projections as
+official future disability estimates.

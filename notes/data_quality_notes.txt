@@ -1,0 +1,35 @@
+
+OREGON HEALTH & DISABILITY PROJECT
+DATA QUALITY NOTES
+
+Dataset:
+PSU County-level Population Estimates by REALD
+2024 definitions; 5-year ACS 2024
+
+Primary worksheet:
+D_A3
+
+Validation results:
+- 36 Oregon counties extracted.
+- 0 duplicate counties.
+- 0 missing disability estimates.
+- 0 missing population totals.
+- 13 under-18 disability estimates carry RSE warnings.
+- 3 estimates have one-star warnings.
+- 10 estimates have two-star warnings.
+- No RSE warning markers in the other two age groups.
+
+Population reconciliation:
+- 24 counties match exactly.
+- 12 counties differ by one person.
+- Maximum absolute difference: 1 person.
+
+Treatment:
+- Original source estimates retained.
+- No estimates adjusted to force reconciliation.
+- RSE warning markers preserved.
+- Small differences documented for transparency.
+
+Important limitation:
+These are 2024 ACS-based estimates, not official
+future disability projections.

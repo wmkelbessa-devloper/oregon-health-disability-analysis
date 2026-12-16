@@ -1,0 +1,47 @@
+OREGON HEALTH & DISABILITY PROJECT
+OFFICIAL METHODOLOGY SUMMARY
+
+Source:
+Portland State University
+Population Research Center
+Methods and Data for Developing Coordinated
+Population Forecasts
+Updated July 2026
+
+KEY FINDINGS
+
+1. County population forecasts use the
+   Cohort Component Method.
+
+2. Sub-area forecasts use the Housing Unit Method.
+
+3. Population changes through births, deaths,
+   and net migration.
+
+4. Disability forecasts use three combined
+   disability groups.
+
+5. Disability estimates consider demographic
+   and geographic differences.
+
+6. PSU assumes disability rates remain relatively
+   stable within demographic and geographic groups.
+
+7. Population aging can increase the number of
+   people with disabilities, even when rates remain
+   stable.
+
+IMPORTANT LIMITATIONS
+
+- ACS estimates have sampling errors.
+- Long-term forecasts are uncertain.
+- Small populations are harder to forecast accurately.
+- Climate change impacts are not explicitly included.
+
+RESEARCH IMPLICATION
+
+We need to examine population growth and disability
+prevalence together to understand potential future
+disability-related service needs.
+
+END OF SUMMARY
