@@ -79,6 +79,7 @@ Our decisions:
 
 The complete 36-county population analysis remains pending compatible Multnomah data.
 
+
 ## Methodology
 
 PSU's methodology describes:
@@ -90,6 +91,32 @@ PSU's methodology describes:
 - The assumption that disability rates remain relatively stable within demographic and geographic groups.
 
 This project documents PSU's methodology but does not claim to reproduce its official disability forecasting model.
+
+
+## Population Visualization Results
+
+The project includes two county-level visualizations using PSU population forecasts for 2025 and 2035.
+
+### 1. County Population Growth (2025–2035)
+
+Shows the projected percentage change in total population for each of the 35 counties included in the PSU dataset.
+
+![County Population Growth 2025–2035](outputs/county_population_growth_percentage_2025_2035.png)
+
+### 2. Population Aged 65+ (2025 vs. 2035)
+
+Compares the percentage of each county's population aged 65 or older in 2025 and 2035.
+
+![County Population Aged 65+](outputs/county_population_65_plus_percentage_2025_2035.png)
+
+### Interpretation and Geographic Coverage
+
+- Both visualizations include 35 counties.
+- Multnomah County is excluded because compatible age-specific forecast data has not yet been obtained.
+- Population growth represents projected percentage change over the ten-year period, not annual growth.
+- The 65+ percentage represents the share of each county's total population aged 65 or older.
+- These are population projections, not disability projections.
+
 
 ## Analytical Limitations
 
