@@ -128,6 +128,15 @@ Compares the percentage of each county's population aged 65 or older in 2025 and
 - Population forecasts are not disability forecasts.
 - Current disability estimates must not be presented as official future disability projections.
 - County coverage must be checked before combining datasets.
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 2.13 KiB | 2.13 MiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/wmkelbessa-devloper/oregon-health-disability-analysis.git
+   64907b8..e05e4ef  main -> main
 
 ## Technology
 
