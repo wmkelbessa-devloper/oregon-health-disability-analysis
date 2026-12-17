@@ -1,173 +1,181 @@
-# Oregon Health & Disability Data Analysis
+# Oregon Health & Disability Data Analytics
 
-**A county-level population and disability data research project focused on Oregon.**
+**A real-world data analytics project exploring population growth, disability estimates, population aging, and residential service availability across Oregon counties.**
+
+[![Python](https://img.shields.io/badge/Python-3.12+-blue)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Data%20Analysis-Pandas-150458)](https://pandas.pydata.org/)
+[![Excel](https://img.shields.io/badge/Reporting-Excel-green)](https://www.microsoft.com/excel)
+[![Status](https://img.shields.io/badge/Status-Analysis%20Completed-success)]()
+
+---
 
 ## Project Overview
 
-This project examines Oregon population forecasts and county-level disability estimates to understand demographic change and potential future disability-related service needs.
+This project transforms multiple Oregon public-sector datasets into an organized analytical resource.
 
-The primary analysis year is **2035**, with 2025 used as the baseline.
+It examines:
 
-The project uses Python and pandas to inspect, extract, clean, validate, and analyze public demographic data.
+- County-level population forecasts from 2025 to 2035.
+- Disability estimates across three age groups.
+- Population aging and county-level demographic change.
+- Provider-reported developmental disability residential vacancies.
 
-## Research Objectives
+The project demonstrates a complete data analytics workflow, including data extraction, cleaning, validation, integration, visualization, documentation, and Excel reporting.
 
-1. Examine county-level population forecasts.
-2. Understand disability estimates by age group.
-3. Evaluate population aging and potential service needs.
-4. Validate source data and document data-quality issues.
-5. Identify limitations affecting county comparisons.
-6. Build a reproducible analytical workflow.
+## Key Findings
 
-## Data Sources
+| Analysis | Finding |
+|---|---:|
+| Population forecast counties | 35 |
+| Disability estimate counties | 36 |
+| Residential provider records | 299 |
+| Counties represented in residential vacancy report | 13 |
+| Known reported residential vacancies | 479 |
+| Missing residential vacancy values | 12 |
+| Excel workbook worksheets | 11 |
+| Embedded workbook charts | 8 |
 
-### Population Forecasts
+**Important:** Residential vacancy figures are provider-reported. They do not represent a verified statewide vacancy total or vacancy rate.
 
-- Source: Portland State University (PSU), Population Research Center.
-- File: `oregon_county_population_forecasts.xlsx`
-- Worksheet: `age_specific_combined_results`
-- Forecast period: 2025–2045.
-- Geographic coverage: 35 Oregon counties.
-- Variables: year, county, sex, five-year age group, population, and source.
-
-### Disability Estimates
-
-- Source: PSU Population Research Center.
-- File: `oregon_county_disability_estimates.xlsx`
-- Worksheet: `D_A3`
-- Based on 2024 American Community Survey (ACS) five-year data.
-- Geographic coverage: 36 Oregon counties.
-- Variables include disability estimates across three age groups.
-
-## Data Quality and Validation
-
-### Population Dataset
-
-- 31,500 original records.
-- 35 counties.
-- 1,260 records per year.
-- 36 records per county per year.
-- No duplicate records identified.
-- No missing values identified in the validated dataset.
-- Forecast years: 2025–2045.
-
-### Disability Dataset
-
-- 36 Oregon counties extracted.
-- No duplicate counties identified.
-- No missing disability estimates identified.
-- 13 under-18 estimates carry relative standard error warnings.
-- 24 counties match population totals exactly.
-- 12 counties differ by one person.
-- Original estimates and warning markers were retained.
-
-## Multnomah County: Geographic Limitation
-
-The PSU age-specific population forecast workbook contains 35 Oregon counties and excludes Multnomah County.
-
-Multnomah County forecasts are handled separately through Metro.
-
-Available Metro county-level forecast totals do not establish a directly compatible age-specific, two-sex dataset.
-
-Our decisions:
-
-- Do not invent missing population figures.
-- Do not estimate missing age-sex groups without a documented method.
-- Keep incompatible datasets separate.
-- Request compatible data from Metro.
-- Document the geographic coverage limitation.
-
-The complete 36-county population analysis remains pending compatible Multnomah data.
-
-
-## Methodology
-
-PSU's methodology describes:
-
-- The Cohort Component Method for county population forecasts.
-- The Housing Unit Method for sub-area forecasts.
-- Population changes through births, deaths, and net migration.
-- Disability estimates and forecasts informed by demographic and geographic characteristics.
-- The assumption that disability rates remain relatively stable within demographic and geographic groups.
-
-This project documents PSU's methodology but does not claim to reproduce its official disability forecasting model.
-
-
-## Population Visualization Results
-
-The project includes two county-level visualizations using PSU population forecasts for 2025 and 2035.
+## Visualizations
 
 ### 1. County Population Growth (2025–2035)
 
-Shows the projected percentage change in total population for each of the 35 counties included in the PSU dataset.
+Projected percentage change in total population across the 35 counties in the PSU forecast dataset.
 
-![County Population Growth 2025–2035](outputs/county_population_growth_percentage_2025_2035.png)
+![County Population Growth](outputs/county_population_growth_percentage_2025_2035.png)
 
 ### 2. Population Aged 65+ (2025 vs. 2035)
 
-Compares the percentage of each county's population aged 65 or older in 2025 and 2035.
+Compares the projected percentage of each county's population aged 65 and older.
 
-![County Population Aged 65+](outputs/county_population_65_plus_percentage_2025_2035.png)
+![Population Aged 65+](outputs/county_population_65_plus_percentage_2025_2035.png)
 
-### Interpretation and Geographic Coverage
+### 3. Disability Estimates by Age Group
 
-- Both visualizations include 35 counties.
-- Multnomah County is excluded because compatible age-specific forecast data has not yet been obtained.
-- Population growth represents projected percentage change over the ten-year period, not annual growth.
-- The 65+ percentage represents the share of each county's total population aged 65 or older.
-- These are population projections, not disability projections.
+County-level comparisons of disability estimates.
 
+**Under age 18**
 
-## Analytical Limitations
+![Disability under 18](outputs/county_disability_share_under_18.png)
 
-- ACS estimates are subject to sampling error.
-- Relative standard error warnings must be considered.
-- Long-term forecasts contain uncertainty.
-- Small populations can be harder to forecast accurately.
-- The cited methodology does not explicitly incorporate future climate change impacts.
-- Population forecasts are not disability forecasts.
-- Current disability estimates must not be presented as official future disability projections.
-- County coverage must be checked before combining datasets.
-Enumerating objects: 6, done.
-Counting objects: 100% (6/6), done.
-Delta compression using up to 10 threads
-Compressing objects: 100% (4/4), done.
-Writing objects: 100% (4/4), 2.13 KiB | 2.13 MiB/s, done.
-Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
-remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
-To https://github.com/wmkelbessa-devloper/oregon-health-disability-analysis.git
-   64907b8..e05e4ef  main -> main
+**Ages 18–64**
 
-## Technology
+![Disability ages 18 to 64](outputs/county_disability_share_18_64.png)
 
-- Python
-- pandas
-- Excel
-- CSV
-- Git and GitHub
-- Tableau (planned)
+**Ages 65 and older**
+
+![Disability ages 65 plus](outputs/county_disability_share_65_plus.png)
+
+### 4. Residential Vacancy Analysis
+
+Reported residential vacancies by county.
+
+![Residential vacancies by county](outputs/residential_vacancies_by_county.png)
+
+Provider distribution by county.
+
+![Residential providers by county](outputs/residential_providers_by_county.png)
+
+Residential vacancy data completeness by provider type.
+
+![Residential vacancy data completeness](outputs/residential_vacancy_data_completeness.png)
+
+## Excel Analytics Workbook
+
+The project includes a professionally formatted Excel workbook with 11 worksheets and 8 embedded charts.
+
+**[Open the Excel workbook](outputs/oregon_health_disability_analytics.xlsx)**
+
+Worksheets include:
+
+1. Executive Summary
+2. Population Forecasts
+3. Population Growth
+4. Age 65+ Analysis
+5. Disability Estimates
+6. Disability by Age
+7. Integrated Analysis
+8. Residential Detail
+9. Vacancy by County
+10. Vacancy by Provider
+11. Sources & Methodology
+
+## Tools and Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Data processing and automation |
+| pandas | Data cleaning and analysis |
+| openpyxl | Excel workbook generation |
+| Matplotlib | Data visualization |
+| Excel | Reporting and presentation |
+| CSV | Structured data storage |
+| Git | Version control |
+| GitHub | Project publication |
+
+## Data Sources
+
+- **Population forecasts:** Portland State University, Population Research Center.
+- **Disability estimates:** PSU county-level estimates based on 2024 American Community Survey five-year data.
+- **Residential vacancy:** Oregon Department of Human Services, Office of Developmental Disabilities Services.
+
+Official residential vacancy information: [ODHS Residential Vacancy Report](https://www.oregon.gov/odhs/providers-partners/idd/Pages/vacancy-report.aspx).
+
+## Data Quality and Limitations
+
+Data integrity is a central principle of this project.
+
+- Population forecasts cover 35 counties; disability estimates cover 36 counties.
+- Multnomah County is excluded from the PSU age-specific population forecast dataset used here.
+- Residential vacancy data covers only 13 counties in the extracted report.
+- Twelve residential provider records have missing vacancy values.
+- Missing values are not replaced with zero.
+- Vacancy information is provider-reported and is not independently verified for accuracy or completeness.
+- A statewide residential vacancy rate is not calculated.
+- Child Foster Home vacancy information is maintained separately from adult residential vacancy analysis.
+- ACS estimates and long-term population forecasts contain uncertainty.
+
+## Project Documentation
+
+- [Full Project Case Study](docs/case_study.md)
+- [Data Sources and References](docs/sources.md)
+- [Data Quality Report](docs/data_quality_report.md)
+
+## Repository Structure
+
+```text
+Oregon_Health_Disability_Project/
+│
+├── raw_data/
+├── clean_data/
+├── outputs/
+├── docs/
+│   ├── case_study.md
+│   ├── sources.md
+│   └── data_quality_report.md
+│
+├── analyze_population.py
+├── analyze_disability_opportunity.py
+├── integrate_population_disability.py
+├── clean_residential_vacancy.py
+├── visualize_population.py
+├── visualize_disability.py
+├── visualize_residential_vacancy.py
+├── build_excel_workbook.py
+│
+├── requirements.txt
+└── README.md
+```
 
 ## Project Status
 
-**In progress**
+**Core data analysis and Excel reporting completed.**
 
-Completed:
-- Original workbooks inspected.
-- Population data extracted and validated.
-- Disability estimates extracted and validated.
-- County coverage mismatch identified.
-- PSU methodology reviewed.
-- Multnomah County source investigation documented.
+The project provides a reproducible analytical workflow and documents remaining geographic coverage limitations.
 
-Pending:
-- Compatible Multnomah County age-specific population data.
-- Complete 36-county population analysis.
-- Integrated population and disability analysis.
-- Additional visualizations.
-- Final research report.
+Future improvements may include obtaining compatible Multnomah County population forecasts, extending geographic coverage, and developing an interactive Tableau dashboard.
 
-## Research Principle
+---
 
-**Data integrity comes before completeness.**
-
-No missing county values are invented, no original estimates are silently adjusted, and methodological limitations are documented transparently.
+**Research principle: Data integrity comes before completeness.**
