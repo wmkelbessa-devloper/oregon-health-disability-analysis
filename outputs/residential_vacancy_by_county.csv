@@ -1,0 +1,14 @@
+County Name,provider_records,reported_vacancy_records,missing_vacancy_records,reported_vacancies,reported_bed_capacity
+Clackamas,65,62,3,120.0,210.0
+Clatsop,1,1,0,2.0,5.0
+Coos,1,1,0,1.0,4.0
+Douglas,1,1,0,2.0,2.0
+Hood River,1,1,0,1.0,3.0
+Lane,1,0,1,0.0,0.0
+Linn,2,1,1,1.0,5.0
+Marion,8,6,2,6.0,22.0
+Multnomah,155,153,2,248.0,496.0
+Polk,3,3,0,9.0,11.0
+Umatilla,1,1,0,1.0,3.0
+Washington,59,56,3,86.0,204.0
+Yamhill,1,1,0,2.0,3.0

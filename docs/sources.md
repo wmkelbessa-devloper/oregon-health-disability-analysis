@@ -114,3 +114,71 @@ Before publishing original source workbooks or derived datasets in a public repo
 Until those requirements are confirmed, original source workbooks and derived datasets should remain outside the public GitHub repository.
 
 The project should provide official source links and instructions for obtaining the original datasets.
+
+
+## 9. Oregon ODDS Residential Vacancy Report
+
+**Source organization:** Oregon Department of Human Services (ODHS), Office of Developmental Disabilities Services (ODDS).
+
+**Official source page:**  
+https://www.oregon.gov/odhs/providers-partners/idd/Pages/vacancy-report.aspx
+
+**Source file:** `oregon_residential_vacancy_report.xlsx`
+
+**Project file:** `raw_data/oregon_residential_vacancy_report.xlsx`
+
+**Worksheet:** `Vacancy Report`
+
+**Report update date:** December 11, 2026 (shown in the workbook as `12.11.26`).
+
+**Project extraction date:** December 16, 2026.
+
+**Data used:**
+- Provider name and provider type
+- County and site location
+- Current vacancies reported by providers
+- Licensed bed capacity
+- Accessibility and service characteristics
+- Provider-reported expertise and placement-readiness information
+
+**Report coverage:** The report is intended to help people identify licensed DD Adult Foster Homes, licensed DD Group Homes, and certified DD Supported Living Programs. It is not a complete inventory of all residential, assisted-living, nursing, or other care facilities in Oregon.
+
+**Cleaning and processing:**
+- Standardized provider-type labels.
+- Converted vacancy and bed-capacity fields to numeric values.
+- Preserved missing values rather than replacing them with zero.
+- Created a vacancy-data-status indicator.
+- Produced county-level and provider-type summaries.
+
+**Current analysis coverage:**
+- 299 provider records.
+- 13 counties represented.
+- 479 reported vacancies among records with reported vacancy values.
+- 12 records have missing vacancy information.
+- 7 records have missing licensed bed-capacity information.
+- No exact duplicate rows were identified.
+
+**Important data-quality and interpretation limitations:**
+
+1. Vacancy information is provider-reported and is not independently checked by ODDS or CDDPs for accuracy or completeness.
+2. Provider updates may be delayed. The report is updated twice monthly.
+3. ODDS verifies that listed providers have an appropriate current license or certificate for authorized services as of each posting date. This does not independently verify vacancy counts.
+4. Missing vacancy values must not be interpreted as zero vacancies. In this dataset, all 12 missing vacancy values belong to Supported Living providers.
+5. The 479 vacancies represent the sum of reported values only, not a verified statewide vacancy total.
+6. The 13 counties represented in this report do not constitute statewide geographic coverage.
+7. A statewide vacancy rate must not be calculated by dividing reported vacancies by the reported bed capacity or by all licensed beds. The report's coverage and reporting completeness do not establish a consistent statewide denominator.
+
+**Separate Child Foster Home source:**
+
+ODHS publishes a separate Child Foster Home (CFH) Vacancy Report:
+
+https://www.oregon.gov/odhs/providers-partners/idd/Documents/cfh-public-vacancy-report.xlsx
+
+CFH data represent a different service population and must be analyzed separately from adult residential vacancy data. The CFH report has not been included in the current adult residential vacancy analysis.
+
+**Processed project outputs:**
+- `clean_data/oregon_residential_vacancy_clean.csv`
+- `outputs/residential_vacancy_by_county.csv`
+- `outputs/residential_vacancy_by_provider_type.csv`
+
+**Responsible interpretation:** These data provide a snapshot of provider-reported vacancies in the reporting population. They should be used to describe reported availability, not to estimate total statewide residential capacity or unmet service demand.

@@ -1,0 +1,4 @@
+Provider Type,provider_records,reported_vacancy_records,missing_vacancy_records,reported_vacancies,reported_bed_capacity
+Adult 24-Hour Residential,239,239,0,366.0,767.0
+Adult Foster Care,43,43,0,103.0,176.0
+Supported Living,17,5,12,10.0,25.0
